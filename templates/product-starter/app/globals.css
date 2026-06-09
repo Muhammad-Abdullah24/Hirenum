@@ -1,0 +1,22 @@
+@import "tailwindcss";
+@import "@hirenum/ui/styles.css";
+
+/* Product-specific custom styling overrides can go here */
+@theme inline {
+  --color-background: var(--bg-primary);
+  --color-foreground: var(--text-primary);
+  --font-sans: var(--font-roboto);
+  --font-mono: "ui-monospace", "SFMono-Regular", Menlo, Monaco, Consolas, monospace;
+
+  /* Custom variables mapping from shared tokens */
+  --color-brand-cyan: var(--brand-cyan);
+  --color-brand-magenta: var(--brand-magenta);
+}
+
+@layer base {
+  body {
+    background: var(--bg-primary);
+    color: var(--text-primary);
+    font-family: var(--font-roboto), "Roboto", "Segoe UI", Helvetica, Arial, sans-serif;
+  }
+}

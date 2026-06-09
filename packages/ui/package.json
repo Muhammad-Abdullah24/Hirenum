@@ -1,0 +1,15 @@
+{
+  "name": "@hirenum/ui",
+  "version": "0.1.0",
+  "private": true,
+  "main": "./src/tokens.js",
+  "exports": {
+    ".": "./src/tokens.js",
+    "./styles.css": "./src/styles.css",
+    "./tailwind-preset": "./src/tailwind-preset.js"
+  },
+  "peerDependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  }
+}
